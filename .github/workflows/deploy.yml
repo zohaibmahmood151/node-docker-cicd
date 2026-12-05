@@ -1,0 +1,23 @@
+
+name: Node.js Docker CI/CD
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker Image
+        run: docker build -t node-docker-cicd:latest .
+
+      - name: Docker Build Successful
+        run: echo "Docker image built successfully!"
