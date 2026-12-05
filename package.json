@@ -1,0 +1,9 @@
+{
+  "name": "node-docker-cicd",
+  "version": "1.0.0",
+  "description": "Node.js Docker CI/CD project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
